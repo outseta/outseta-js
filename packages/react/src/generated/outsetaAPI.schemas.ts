@@ -4269,11 +4269,6 @@ export type MessageAllOf = {
   EmailLinks?: EmailLink[] | null;
   SpamAssassinScore?: number;
   SpamStatus?: SpamStatus;
-  /**
-   * @maxLength 1024
-   * @nullable
-   */
-  SpamReason?: string | null;
 };
 
 export type Message = AbstractQcountBean & MessageAllOf;
@@ -8155,7 +8150,377 @@ export type AccountPrimaryPersonUpdatedWebhookPayloadAllOf = {
 
 export type AccountPrimaryPersonUpdatedWebhookPayload = AccountWebhookEntity & AccountPrimaryPersonUpdatedWebhookPayloadAllOf;
 
-export type AccountBillingInvoiceCreatedWebhookPayload = AccountWebhookEntity;
+export type StripeInvoiceWebhookEventDataStripeDiscountsItem = {
+  /**
+   * @maxLength 10
+   * @nullable
+   */
+  Uid?: string | null;
+  /** @nullable */
+  _objectType?: string | null;
+  /** @minLength 1 */
+  Created: string;
+  /** @minLength 1 */
+  Updated: string;
+  /**
+   * @maxLength 255
+   * @nullable
+   */
+  StripeId?: string | null;
+  IsLivemode?: boolean;
+  /**
+   * @maxLength 255
+   * @nullable
+   */
+  CheckoutSessionId?: string | null;
+  /** @nullable */
+  End?: string | null;
+  /**
+   * @maxLength 255
+   * @nullable
+   */
+  InvoiceId?: string | null;
+  /**
+   * @maxLength 255
+   * @nullable
+   */
+  InvoiceItemId?: string | null;
+  IsDeleted?: boolean;
+  Start?: string;
+  /**
+   * @maxLength 255
+   * @nullable
+   */
+  SubscriptionId?: string | null;
+  /**
+   * @maxLength 255
+   * @nullable
+   */
+  SubscriptionItemId?: string | null;
+  /** @nullable */
+  CouponId?: string | null;
+  /** @nullable */
+  CustomerId?: string | null;
+  /** @nullable */
+  PromotionCodeId?: string | null;
+};
+
+/**
+ * `1` - Individual, `2` - Team
+ */
+export type StripeInvoiceWebhookEventDataStripeInvoiceLineItemsItemStripePriceStripeProductAccountRegistrationMode = typeof StripeInvoiceWebhookEventDataStripeInvoiceLineItemsItemStripePriceStripeProductAccountRegistrationMode[keyof typeof StripeInvoiceWebhookEventDataStripeInvoiceLineItemsItemStripePriceStripeProductAccountRegistrationMode];
+
+
+// eslint-disable-next-line @typescript-eslint/no-redeclare
+export const StripeInvoiceWebhookEventDataStripeInvoiceLineItemsItemStripePriceStripeProductAccountRegistrationMode = {
+  Individual: 1,
+  Team: 2,
+} as const;
+
+/**
+ * @nullable
+ */
+export type StripeInvoiceWebhookEventDataStripeInvoiceLineItemsItemStripePriceStripeProduct = {
+  /**
+   * @maxLength 10
+   * @nullable
+   */
+  Uid?: string | null;
+  /** @nullable */
+  _objectType?: string | null;
+  /** @minLength 1 */
+  Created?: string;
+  /** @minLength 1 */
+  Updated?: string;
+  /**
+   * @maxLength 255
+   * @nullable
+   */
+  StripeId?: string | null;
+  IsLivemode?: boolean;
+  /**
+   * @maxLength 250
+   * @nullable
+   */
+  Name?: string | null;
+  /**
+   * @maxLength 255
+   * @nullable
+   */
+  DefaultPriceId?: string | null;
+  /** @nullable */
+  Description?: string | null;
+  IsActive?: boolean;
+  /**
+   * @maxLength 36
+   * @nullable
+   */
+  TaxCodeId?: string | null;
+  /**
+   * @maxLength 250
+   * @nullable
+   */
+  UnitLabel?: string | null;
+  /** `1` - Individual, `2` - Team */
+  AccountRegistrationMode?: StripeInvoiceWebhookEventDataStripeInvoiceLineItemsItemStripePriceStripeProductAccountRegistrationMode;
+  ExpiresAfterMonths?: number;
+  /** @nullable */
+  ExpirationDate?: string | null;
+  IsPerUser?: boolean;
+  IsQuantityEditable?: boolean;
+  /** @nullable */
+  MaximumPeople?: number | null;
+  /** @nullable */
+  MinimumQuantity?: number | null;
+  /**
+   * @maxLength 250
+   * @nullable
+   */
+  PostLoginPath?: string | null;
+  /**
+   * @maxLength 500
+   * @nullable
+   */
+  PostPurchaseUrl?: string | null;
+  RequirePaymentInformation?: boolean;
+  TrialPeriodDays?: number;
+  /** @nullable */
+  TrialUntilDate?: string | null;
+  NumberOfPurchases?: number;
+  NumberOfSubscriptions?: number;
+  /** @nullable */
+  Quantity?: number | null;
+} | null;
+
+/**
+ * @nullable
+ */
+export type StripeInvoiceWebhookEventDataStripeInvoiceLineItemsItemStripePrice = {
+  /**
+   * @maxLength 10
+   * @nullable
+   */
+  Uid?: string | null;
+  /** @nullable */
+  _objectType?: string | null;
+  /** @minLength 1 */
+  Created?: string;
+  /** @minLength 1 */
+  Updated?: string;
+  /**
+   * @maxLength 255
+   * @nullable
+   */
+  StripeId?: string | null;
+  IsLivemode?: boolean;
+  /**
+   * @maxLength 36
+   * @nullable
+   */
+  BillingScheme?: string | null;
+  /**
+   * @maxLength 36
+   * @nullable
+   */
+  Currency?: string | null;
+  /** @nullable */
+  CustomUnitAmount_Maximum?: number | null;
+  /** @nullable */
+  CustomUnitAmount_Minimum?: number | null;
+  /** @nullable */
+  CustomUnitAmount_Preset?: number | null;
+  IsActive?: boolean;
+  /**
+   * @maxLength 250
+   * @nullable
+   */
+  Nickname?: string | null;
+  /**
+   * @maxLength 36
+   * @nullable
+   */
+  Recurring_Interval?: string | null;
+  /** @nullable */
+  Recurring_IntervalCount?: number | null;
+  /**
+   * @maxLength 36
+   * @nullable
+   */
+  Recurring_UsageType?: string | null;
+  /** @nullable */
+  StripeProduct?: StripeInvoiceWebhookEventDataStripeInvoiceLineItemsItemStripePriceStripeProduct;
+  /**
+   * @maxLength 36
+   * @nullable
+   */
+  TaxBehavior?: string | null;
+  /**
+   * @maxLength 36
+   * @nullable
+   */
+  TiersMode?: string | null;
+  /** @nullable */
+  TransformQuantity_DivideBy?: number | null;
+  /**
+   * @maxLength 36
+   * @nullable
+   */
+  Type?: string | null;
+  /** @nullable */
+  UnitAmount?: number | null;
+  /** @nullable */
+  UnitAmountDecimal?: number | null;
+  ShowInSignUpForm?: boolean;
+  /** @nullable */
+  CurrencySymbol?: string | null;
+  /** @nullable */
+  CurrencyUnitAmount?: number | null;
+  /** @nullable */
+  CurrencyUnitAmountDecimal?: number | null;
+  /** @nullable */
+  Recurring_IntervalDays?: number | null;
+  /** @nullable */
+  Recurring_Description?: string | null;
+  /** @nullable */
+  StripeMeterId?: string | null;
+  /** @nullable */
+  StripeProductId?: string | null;
+} | null;
+
+export type StripeInvoiceWebhookEventDataStripeInvoiceLineItemsItem = {
+  /**
+   * @maxLength 10
+   * @nullable
+   */
+  Uid?: string | null;
+  /** @nullable */
+  _objectType?: string | null;
+  /** @minLength 1 */
+  Created: string;
+  /** @minLength 1 */
+  Updated: string;
+  /**
+   * @maxLength 255
+   * @nullable
+   */
+  StripeId?: string | null;
+  IsLivemode?: boolean;
+  Amount?: number;
+  /**
+   * @maxLength 3
+   * @nullable
+   */
+  Currency?: string | null;
+  /** @nullable */
+  Description?: string | null;
+  PeriodStart?: string;
+  PeriodEnd?: string;
+  /** @nullable */
+  Quantity?: number | null;
+  /** @nullable */
+  StripePrice?: StripeInvoiceWebhookEventDataStripeInvoiceLineItemsItemStripePrice;
+  /** @nullable */
+  EndDate?: string | null;
+  /**
+   * @maxLength 20
+   * @nullable
+   */
+  LineType?: string | null;
+  /** @nullable */
+  CurrencyAmount?: number | null;
+};
+
+export interface StripeInvoiceWebhookEventData {
+  /**
+   * @maxLength 10
+   * @nullable
+   */
+  Uid?: string | null;
+  /** @nullable */
+  _objectType?: string | null;
+  /** @minLength 1 */
+  Created: string;
+  /** @minLength 1 */
+  Updated: string;
+  /**
+   * @maxLength 255
+   * @nullable
+   */
+  StripeId?: string | null;
+  IsLivemode?: boolean;
+  AmountDue?: number;
+  AmountPaid?: number;
+  AmountShipping?: number;
+  AttemptCount?: number;
+  Attempted?: boolean;
+  /**
+   * @maxLength 3
+   * @nullable
+   */
+  Currency?: string | null;
+  /** @nullable */
+  Description?: string | null;
+  /** @nullable */
+  FinalizedAt?: string | null;
+  /**
+   * @maxLength 500
+   * @nullable
+   */
+  HostedInvoiceUrl?: string | null;
+  /**
+   * @maxLength 500
+   * @nullable
+   */
+  InvoicePdf?: string | null;
+  /** @nullable */
+  NextPaymentAttempt?: string | null;
+  /**
+   * @maxLength 50
+   * @nullable
+   */
+  Number?: string | null;
+  PeriodEnd?: string;
+  PeriodStart?: string;
+  /**
+   * @maxLength 30
+   * @nullable
+   */
+  Status?: string | null;
+  /** @nullable */
+  StripeDiscounts?: StripeInvoiceWebhookEventDataStripeDiscountsItem[] | null;
+  /** @nullable */
+  StripeInvoiceLineItems?: StripeInvoiceWebhookEventDataStripeInvoiceLineItemsItem[] | null;
+  SubTotal?: number;
+  /** @nullable */
+  SubTotalExcludingTax?: number | null;
+  /**
+   * @maxLength 255
+   * @nullable
+   */
+  SubscriptionId?: string | null;
+  /** @nullable */
+  Tax?: number | null;
+  Total?: number;
+  /** @nullable */
+  TotalExcludingTax?: number | null;
+  IsImported?: boolean;
+  IsRefunded?: boolean;
+  CurrencyAmountDue?: number;
+  CurrencyAmountPaid?: number;
+  /** @nullable */
+  CurrencySymbol?: string | null;
+  CurrencyTotal?: number;
+  CurrencyTotalExcludingTax?: number;
+  CurrencySubTotal?: number;
+  CurrencySubTotalExcludingTax?: number;
+  CurrencyTax?: number;
+}
+
+export type AccountBillingInvoiceCreatedWebhookPayloadAllOf = {
+  ActivityEventData?: StripeInvoiceWebhookEventData;
+};
+
+export type AccountBillingInvoiceCreatedWebhookPayload = AccountWebhookEntity & AccountBillingInvoiceCreatedWebhookPayloadAllOf;
 
 /**
  * @nullable
