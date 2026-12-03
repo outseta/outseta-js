@@ -1,5 +1,12 @@
 # @outseta/node-sdk
 
+## 0.3.74
+
+### Patch Changes
+
+- Updated dependencies [4bc96ea]
+  - @outseta/api-client@0.4.20
+
 ## 0.3.73
 
 ### Patch Changes
