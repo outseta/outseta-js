@@ -3,7 +3,6 @@ import type { UsageAllOfInvoice } from './usageAllOfInvoice';
 import type { SubscriptionAddOn } from './subscriptionAddOn';
 
 export type UsageAllOf = {
-  /** @minLength 1 */
   UsageDate: string;
   /** @nullable */
   Invoice?: UsageAllOfInvoice;

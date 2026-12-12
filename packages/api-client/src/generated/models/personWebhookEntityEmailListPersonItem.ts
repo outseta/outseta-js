@@ -9,9 +9,7 @@ export type PersonWebhookEntityEmailListPersonItem = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
   /** `1` - Subscribed, `2` - Unsubscribed, `3` - Cleaned, `4` - Confirmed */
   EmailListSubscriberStatus?: PersonWebhookEntityEmailListPersonItemEmailListSubscriberStatus;

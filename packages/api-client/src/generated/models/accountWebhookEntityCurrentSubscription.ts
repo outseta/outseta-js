@@ -16,9 +16,7 @@ export type AccountWebhookEntityCurrentSubscription = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created?: string;
-  /** @minLength 1 */
   Updated?: string;
   /** `1` - Monthly, `2` - Yearly, `3` - Quarterly, `4` - One Time */
   BillingRenewalTerm?: AccountWebhookEntityCurrentSubscriptionBillingRenewalTerm;

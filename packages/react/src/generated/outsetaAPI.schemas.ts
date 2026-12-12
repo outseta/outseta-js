@@ -39,9 +39,7 @@ export interface AbstractBean {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   readonly Created: string;
-  /** @minLength 1 */
   readonly Updated: string;
 }
 
@@ -5306,7 +5304,6 @@ export type BillSettings = AbstractQcountBean & BillSettingsAllOf;
 export type UsageAllOfInvoice = Invoice | null;
 
 export type UsageAllOf = {
-  /** @minLength 1 */
   UsageDate: string;
   /** @nullable */
   Invoice?: UsageAllOfInvoice;
@@ -5557,9 +5554,7 @@ export type AccountWebhookEntityBillingAddress = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created?: string;
-  /** @minLength 1 */
   Updated?: string;
   /**
    * @maxLength 250
@@ -5614,9 +5609,7 @@ export type AccountWebhookEntityMailingAddress = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created?: string;
-  /** @minLength 1 */
   Updated?: string;
   /**
    * @maxLength 250
@@ -5690,9 +5683,7 @@ export type AccountWebhookEntityPaymentInformation = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created?: string;
-  /** @minLength 1 */
   Updated?: string;
   /**
    * @maxLength 250
@@ -5778,9 +5769,7 @@ export type AccountWebhookEntityPersonAccountItemPerson = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created?: string;
-  /** @minLength 1 */
   Updated?: string;
   /**
    * @maxLength 250
@@ -5890,9 +5879,7 @@ export type AccountWebhookEntityPersonAccountItem = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
   /** @nullable */
   Person?: AccountWebhookEntityPersonAccountItemPerson;
@@ -5913,9 +5900,7 @@ export type AccountWebhookEntityStripeInvoicesItem = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
   /**
    * @maxLength 255
@@ -6007,9 +5992,7 @@ export type AccountWebhookEntityStripePaymentMethodsItem = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
   /**
    * @maxLength 255
@@ -6043,9 +6026,7 @@ export type AccountWebhookEntityStripeSubscriptionsItem = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
   /**
    * @maxLength 255
@@ -6129,9 +6110,7 @@ export type AccountWebhookEntitySubscriptionsItemPlanPlanFamily = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created?: string;
-  /** @minLength 1 */
   Updated?: string;
   /**
    * @maxLength 250
@@ -6162,9 +6141,7 @@ export type AccountWebhookEntitySubscriptionsItemPlanPlanAddOnsItem = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
   IsUserSelectable: boolean;
 };
@@ -6177,9 +6154,7 @@ export type AccountWebhookEntitySubscriptionsItemPlanContentGroupsItem = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
   /**
    * @minLength 1
@@ -6204,9 +6179,7 @@ export type AccountWebhookEntitySubscriptionsItemPlan = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created?: string;
-  /** @minLength 1 */
   Updated?: string;
   /**
    * @maxLength 250
@@ -6300,9 +6273,7 @@ export type AccountWebhookEntitySubscriptionsItemSubscriptionAddOnsItemAddOn = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created?: string;
-  /** @minLength 1 */
   Updated?: string;
   /**
    * @maxLength 250
@@ -6346,9 +6317,7 @@ export type AccountWebhookEntitySubscriptionsItemSubscriptionAddOnsItem = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
   /** `1` - Monthly, `2` - Yearly, `3` - Quarterly, `4` - One Time */
   BillingRenewalTerm?: AccountWebhookEntitySubscriptionsItemSubscriptionAddOnsItemBillingRenewalTerm;
@@ -6393,9 +6362,7 @@ export type AccountWebhookEntitySubscriptionsItemDiscountCouponSubscriptionsItem
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created?: string;
-  /** @minLength 1 */
   Updated?: string;
   /** @nullable */
   UniqueIdentifier?: string | null;
@@ -6430,9 +6397,7 @@ export type AccountWebhookEntitySubscriptionsItemDiscountCouponSubscriptionsItem
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
   /** @nullable */
   RedeemedDate?: string | null;
@@ -6470,9 +6435,7 @@ export type AccountWebhookEntitySubscriptionsItemLatestInvoice = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created?: string;
-  /** @minLength 1 */
   Updated?: string;
   InvoiceDate?: string;
   /** @nullable */
@@ -6518,9 +6481,7 @@ export type AccountWebhookEntitySubscriptionsItem = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
   /** `1` - Monthly, `2` - Yearly, `3` - Quarterly, `4` - One Time */
   BillingRenewalTerm?: AccountWebhookEntitySubscriptionsItemBillingRenewalTerm;
@@ -6562,9 +6523,7 @@ export type AccountWebhookEntityDealsItem = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
   /**
    * @minLength 1
@@ -6596,9 +6555,7 @@ export type AccountWebhookEntityTaxIdsItem = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
   /**
    * @maxLength 255
@@ -6639,9 +6596,7 @@ export type AccountWebhookEntityCurrentStripeProductInstancesItem = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
   /**
    * @maxLength 255
@@ -6728,9 +6683,7 @@ export type AccountWebhookEntityCurrentSubscriptionPlanPlanFamily = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created?: string;
-  /** @minLength 1 */
   Updated?: string;
   /**
    * @maxLength 250
@@ -6761,9 +6714,7 @@ export type AccountWebhookEntityCurrentSubscriptionPlanPlanAddOnsItem = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
   IsUserSelectable: boolean;
 };
@@ -6776,9 +6727,7 @@ export type AccountWebhookEntityCurrentSubscriptionPlanContentGroupsItem = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
   /**
    * @minLength 1
@@ -6803,9 +6752,7 @@ export type AccountWebhookEntityCurrentSubscriptionPlan = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created?: string;
-  /** @minLength 1 */
   Updated?: string;
   /**
    * @maxLength 250
@@ -6899,9 +6846,7 @@ export type AccountWebhookEntityCurrentSubscriptionSubscriptionAddOnsItemAddOn =
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created?: string;
-  /** @minLength 1 */
   Updated?: string;
   /**
    * @maxLength 250
@@ -6945,9 +6890,7 @@ export type AccountWebhookEntityCurrentSubscriptionSubscriptionAddOnsItem = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
   /** `1` - Monthly, `2` - Yearly, `3` - Quarterly, `4` - One Time */
   BillingRenewalTerm?: AccountWebhookEntityCurrentSubscriptionSubscriptionAddOnsItemBillingRenewalTerm;
@@ -6992,9 +6935,7 @@ export type AccountWebhookEntityCurrentSubscriptionDiscountCouponSubscriptionsIt
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created?: string;
-  /** @minLength 1 */
   Updated?: string;
   /** @nullable */
   UniqueIdentifier?: string | null;
@@ -7029,9 +6970,7 @@ export type AccountWebhookEntityCurrentSubscriptionDiscountCouponSubscriptionsIt
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
   /** @nullable */
   RedeemedDate?: string | null;
@@ -7069,9 +7008,7 @@ export type AccountWebhookEntityCurrentSubscriptionLatestInvoice = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created?: string;
-  /** @minLength 1 */
   Updated?: string;
   InvoiceDate?: string;
   /** @nullable */
@@ -7120,9 +7057,7 @@ export type AccountWebhookEntityCurrentSubscription = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created?: string;
-  /** @minLength 1 */
   Updated?: string;
   /** `1` - Monthly, `2` - Yearly, `3` - Quarterly, `4` - One Time */
   BillingRenewalTerm?: AccountWebhookEntityCurrentSubscriptionBillingRenewalTerm;
@@ -7194,9 +7129,7 @@ export type AccountWebhookEntityLatestSubscriptionPlanPlanFamily = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created?: string;
-  /** @minLength 1 */
   Updated?: string;
   /**
    * @maxLength 250
@@ -7227,9 +7160,7 @@ export type AccountWebhookEntityLatestSubscriptionPlanPlanAddOnsItem = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
   IsUserSelectable: boolean;
 };
@@ -7242,9 +7173,7 @@ export type AccountWebhookEntityLatestSubscriptionPlanContentGroupsItem = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
   /**
    * @minLength 1
@@ -7269,9 +7198,7 @@ export type AccountWebhookEntityLatestSubscriptionPlan = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created?: string;
-  /** @minLength 1 */
   Updated?: string;
   /**
    * @maxLength 250
@@ -7365,9 +7292,7 @@ export type AccountWebhookEntityLatestSubscriptionSubscriptionAddOnsItemAddOn = 
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created?: string;
-  /** @minLength 1 */
   Updated?: string;
   /**
    * @maxLength 250
@@ -7411,9 +7336,7 @@ export type AccountWebhookEntityLatestSubscriptionSubscriptionAddOnsItem = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
   /** `1` - Monthly, `2` - Yearly, `3` - Quarterly, `4` - One Time */
   BillingRenewalTerm?: AccountWebhookEntityLatestSubscriptionSubscriptionAddOnsItemBillingRenewalTerm;
@@ -7458,9 +7381,7 @@ export type AccountWebhookEntityLatestSubscriptionDiscountCouponSubscriptionsIte
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created?: string;
-  /** @minLength 1 */
   Updated?: string;
   /** @nullable */
   UniqueIdentifier?: string | null;
@@ -7495,9 +7416,7 @@ export type AccountWebhookEntityLatestSubscriptionDiscountCouponSubscriptionsIte
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
   /** @nullable */
   RedeemedDate?: string | null;
@@ -7535,9 +7454,7 @@ export type AccountWebhookEntityLatestSubscriptionLatestInvoice = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created?: string;
-  /** @minLength 1 */
   Updated?: string;
   InvoiceDate?: string;
   /** @nullable */
@@ -7586,9 +7503,7 @@ export type AccountWebhookEntityLatestSubscription = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created?: string;
-  /** @minLength 1 */
   Updated?: string;
   /** `1` - Monthly, `2` - Yearly, `3` - Quarterly, `4` - One Time */
   BillingRenewalTerm?: AccountWebhookEntityLatestSubscriptionBillingRenewalTerm;
@@ -7645,9 +7560,7 @@ export type AccountWebhookEntityPrimaryContact = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created?: string;
-  /** @minLength 1 */
   Updated?: string;
   /**
    * @maxLength 250
@@ -7760,9 +7673,7 @@ export type AccountWebhookEntityPrimarySubscription = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created?: string;
-  /** @minLength 1 */
   Updated?: string;
   /** `1` - Monthly, `2` - Yearly, `3` - Quarterly, `4` - One Time */
   BillingRenewalTerm?: AccountWebhookEntityPrimarySubscriptionBillingRenewalTerm;
@@ -7799,9 +7710,7 @@ export type AccountWebhookEntityPrimaryStripeSubscription = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created?: string;
-  /** @minLength 1 */
   Updated?: string;
   /**
    * @maxLength 255
@@ -7868,9 +7777,7 @@ export interface AccountWebhookEntity {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
   /**
    * @maxLength 255
@@ -8159,9 +8066,7 @@ export type StripeInvoiceWebhookEventDataStripeDiscountsItem = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
   /**
    * @maxLength 255
@@ -8229,9 +8134,7 @@ export type StripeInvoiceWebhookEventDataStripeInvoiceLineItemsItemStripePriceSt
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created?: string;
-  /** @minLength 1 */
   Updated?: string;
   /**
    * @maxLength 255
@@ -8304,9 +8207,7 @@ export type StripeInvoiceWebhookEventDataStripeInvoiceLineItemsItemStripePrice =
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created?: string;
-  /** @minLength 1 */
   Updated?: string;
   /**
    * @maxLength 255
@@ -8396,9 +8297,7 @@ export type StripeInvoiceWebhookEventDataStripeInvoiceLineItemsItem = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
   /**
    * @maxLength 255
@@ -8439,9 +8338,7 @@ export interface StripeInvoiceWebhookEventData {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
   /**
    * @maxLength 255
@@ -8662,9 +8559,7 @@ export type PersonWebhookEntityMailingAddress = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created?: string;
-  /** @minLength 1 */
   Updated?: string;
   /**
    * @maxLength 250
@@ -8743,9 +8638,7 @@ export type PersonWebhookEntityPersonAccountItem = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
   /** @nullable */
   Account?: PersonWebhookEntityPersonAccountItemAccount;
@@ -8766,9 +8659,7 @@ export type PersonWebhookEntityDealPeopleItem = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
 };
 
@@ -8780,9 +8671,7 @@ export type PersonWebhookEntityLeadFormSubmissionsItem = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
   /** @nullable */
   RefererURL?: string | null;
@@ -8836,9 +8725,7 @@ export type PersonWebhookEntityAccount = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created?: string;
-  /** @minLength 1 */
   Updated?: string;
   /**
    * @maxLength 255
@@ -8993,9 +8880,7 @@ export type PersonWebhookEntityEmailListPersonItem = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
   /** `1` - Subscribed, `2` - Unsubscribed, `3` - Cleaned, `4` - Confirmed */
   EmailListSubscriberStatus?: PersonWebhookEntityEmailListPersonItemEmailListSubscriberStatus;
@@ -9054,9 +8939,7 @@ export type PersonWebhookEntityDiscordUser = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created?: string;
-  /** @minLength 1 */
   Updated?: string;
   /**
    * @maxLength 250
@@ -9085,9 +8968,7 @@ export interface PersonWebhookEntity {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
   /**
    * @maxLength 250
@@ -9401,9 +9282,7 @@ export type DealWebhookEntityDealPipelineStage = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created?: string;
-  /** @minLength 1 */
   Updated?: string;
   Weight?: number;
   /**
@@ -9456,9 +9335,7 @@ export type DealWebhookEntityAccount = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created?: string;
-  /** @minLength 1 */
   Updated?: string;
   /**
    * @maxLength 255
@@ -9599,9 +9476,7 @@ export type DealWebhookEntityDealPeopleItem = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
 };
 
@@ -9628,9 +9503,7 @@ export type DealWebhookEntityOwner = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created?: string;
-  /** @minLength 1 */
   Updated?: string;
   /**
    * @maxLength 250
@@ -9726,9 +9599,7 @@ export interface DealWebhookEntity {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
   /**
    * @minLength 1
@@ -9789,9 +9660,7 @@ export interface TaskWebhookEventData {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
   /**
    * @maxLength 250
@@ -9839,9 +9708,7 @@ export type PlanWebhookEntityPlanFamily = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created?: string;
-  /** @minLength 1 */
   Updated?: string;
   /**
    * @maxLength 250
@@ -9888,9 +9755,7 @@ export type PlanWebhookEntityPlanAddOnsItemAddOn = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created?: string;
-  /** @minLength 1 */
   Updated?: string;
   /**
    * @maxLength 250
@@ -9934,9 +9799,7 @@ export type PlanWebhookEntityPlanAddOnsItem = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
   /** @nullable */
   AddOn?: PlanWebhookEntityPlanAddOnsItemAddOn;
@@ -9951,9 +9814,7 @@ export type PlanWebhookEntityContentGroupsItem = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
   /**
    * @minLength 1
@@ -9975,9 +9836,7 @@ export interface PlanWebhookEntity {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
   /**
    * @maxLength 250
@@ -10058,9 +9917,7 @@ export type AddOnWebhookEntityPlanAddOnsItem = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
   IsUserSelectable: boolean;
 };
@@ -10073,9 +9930,7 @@ export type AddOnWebhookEntityContentGroupsItem = {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
   /**
    * @minLength 1
@@ -10097,9 +9952,7 @@ export interface AddOnWebhookEntity {
   Uid?: string | null;
   /** @nullable */
   _objectType?: string | null;
-  /** @minLength 1 */
   Created: string;
-  /** @minLength 1 */
   Updated: string;
   /**
    * @maxLength 250
