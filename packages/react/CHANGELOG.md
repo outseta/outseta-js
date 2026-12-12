@@ -1,5 +1,13 @@
 # @outseta/react
 
+## 0.5.22
+
+### Patch Changes
+
+- e7e1ddd: Update API spec.
+- Updated dependencies [e7e1ddd]
+  - @outseta/api-client@0.4.22
+
 ## 0.5.21
 
 ### Patch Changes
