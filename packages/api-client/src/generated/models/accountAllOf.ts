@@ -17,6 +17,7 @@ import type { AccountAllOfLatestSubscription } from './accountAllOfLatestSubscri
 import type { AccountAllOfPrimaryContact } from './accountAllOfPrimaryContact';
 import type { AccountAllOfPrimarySubscription } from './accountAllOfPrimarySubscription';
 import type { AccountAllOfPrimaryStripeSubscription } from './accountAllOfPrimaryStripeSubscription';
+import type { AccountAllOfEngagementMetrics } from './accountAllOfEngagementMetrics';
 import type { AccountAllOfStripeCheckoutMetadata } from './accountAllOfStripeCheckoutMetadata';
 
 export type AccountAllOf = {
@@ -154,6 +155,8 @@ export type AccountAllOf = {
   PrimarySubscription?: AccountAllOfPrimarySubscription;
   /** @nullable */
   PrimaryStripeSubscription?: AccountAllOfPrimaryStripeSubscription;
+  /** @nullable */
+  EngagementMetrics?: AccountAllOfEngagementMetrics;
   /** @nullable */
   RecaptchaToken?: string | null;
   /** @nullable */

@@ -602,6 +602,11 @@ export type AccountAllOfPrimaryStripeSubscription = StripeSubscription | null;
 /**
  * @nullable
  */
+export type AccountAllOfEngagementMetrics = {[key: string]: boolean} | null;
+
+/**
+ * @nullable
+ */
 export type AccountAllOfStripeCheckoutMetadata = {[key: string]: string} | null;
 
 export type AccountAllOf = {
@@ -739,6 +744,8 @@ export type AccountAllOf = {
   PrimarySubscription?: AccountAllOfPrimarySubscription;
   /** @nullable */
   PrimaryStripeSubscription?: AccountAllOfPrimaryStripeSubscription;
+  /** @nullable */
+  EngagementMetrics?: AccountAllOfEngagementMetrics;
   /** @nullable */
   RecaptchaToken?: string | null;
   /** @nullable */
@@ -4733,6 +4740,44 @@ export const BackGroundTaskType = {
   RepopulateDailySegmentTask: 24,
   ExportSegmentPeopleTask: 25,
 } as const;
+
+export type EngagementMetricAllOf = {
+  AllowUserUpdates?: boolean;
+  /**
+   * @minLength 1
+   * @maxLength 250
+   */
+  Name: string;
+  /**
+   * @minLength 1
+   * @maxLength 250
+   */
+  SystemName: string;
+};
+
+export type EngagementMetric = AbstractQcountBean & EngagementMetricAllOf;
+
+export type EngagementGroupAllOf = {
+  /**
+   * @minLength 1
+   * @maxLength 250
+   */
+  Name: string;
+  /**
+   * @minLength 1
+   * @maxLength 250
+   */
+  SystemName: string;
+  /** @nullable */
+  MetricUids?: string[] | null;
+};
+
+export type EngagementGroup = AbstractQcountBean & EngagementGroupAllOf;
+
+export interface MetricValueRequest {
+  /** @nullable */
+  Value?: boolean | null;
+}
 
 export interface ResolveLeadFormSubmissionFieldsRequest {
   /** @nullable */
