@@ -1,5 +1,11 @@
 # @outseta/api-client
 
+## 0.4.23
+
+### Patch Changes
+
+- f1f669a: Update API spec.
+
 ## 0.4.22
 
 ### Patch Changes

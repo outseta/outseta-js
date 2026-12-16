@@ -1,5 +1,12 @@
 # @outseta/n8n-nodes-outseta
 
+## 0.1.81
+
+### Patch Changes
+
+- Updated dependencies [f1f669a]
+  - @outseta/api-client@0.4.23
+
 ## 0.1.80
 
 ### Patch Changes
