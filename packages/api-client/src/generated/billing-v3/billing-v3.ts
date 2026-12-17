@@ -1000,7 +1000,7 @@ export const stripeCouponsGet = async (couponUid: string | null, options?: Reque
 
 /**
  * The coupon is also deleted in the connected Stripe account. A coupon that was ever
-applied to a subscription or invoice cannot be deleted.
+redeemed, directly or through one of its promotion codes, cannot be deleted.
  * @summary Delete a coupon.
  */
 export type stripeCouponsDeleteResponse200 = {
