@@ -4452,6 +4452,11 @@ export type QcountAllOf = {
    * @nullable
    */
   StripeCurrencySymbol?: string | null;
+  /**
+   * @maxLength 2
+   * @nullable
+   */
+  StripeAccountCountry?: string | null;
   PaymentsGatewayActivationStatus?: PaymentsGatewayActivationStatus;
   /**
    * @maxLength 50
