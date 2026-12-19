@@ -260,6 +260,7 @@ export * from './billingInvoiceStatus';
 export * from './billingRenewalTerm';
 export * from './billingSystem';
 export * from './billingTransactionType';
+export * from './blockedSendersRequest';
 export * from './broadcastCampaign';
 export * from './broadcastCampaignAllOf';
 export * from './broadcastCampaignAllOfCampaign';
