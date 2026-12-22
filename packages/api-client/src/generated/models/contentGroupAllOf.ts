@@ -15,6 +15,7 @@ export type ContentGroupAllOf = {
    * @nullable
    */
   AccessDeniedPath?: string | null;
+  AllowAnyAuthenticatedUser?: boolean;
   /** @nullable */
   ContentGroupItems?: ContentGroupItem[] | null;
   /** @nullable */

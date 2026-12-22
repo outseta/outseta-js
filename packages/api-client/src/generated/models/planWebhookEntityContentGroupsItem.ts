@@ -20,4 +20,5 @@ export type PlanWebhookEntityContentGroupsItem = {
    * @nullable
    */
   AccessDeniedPath?: string | null;
+  AllowAnyAuthenticatedUser?: boolean;
 };

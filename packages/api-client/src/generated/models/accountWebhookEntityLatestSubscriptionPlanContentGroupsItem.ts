@@ -20,4 +20,5 @@ export type AccountWebhookEntityLatestSubscriptionPlanContentGroupsItem = {
    * @nullable
    */
   AccessDeniedPath?: string | null;
+  AllowAnyAuthenticatedUser?: boolean;
 };

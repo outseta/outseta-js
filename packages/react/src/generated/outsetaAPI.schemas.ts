@@ -1153,6 +1153,7 @@ export type ContentGroupAllOf = {
    * @nullable
    */
   AccessDeniedPath?: string | null;
+  AllowAnyAuthenticatedUser?: boolean;
   /** @nullable */
   ContentGroupItems?: ContentGroupItem[] | null;
   /** @nullable */
@@ -6226,6 +6227,7 @@ export type AccountWebhookEntitySubscriptionsItemPlanContentGroupsItem = {
    * @nullable
    */
   AccessDeniedPath?: string | null;
+  AllowAnyAuthenticatedUser?: boolean;
 };
 
 /**
@@ -6799,6 +6801,7 @@ export type AccountWebhookEntityCurrentSubscriptionPlanContentGroupsItem = {
    * @nullable
    */
   AccessDeniedPath?: string | null;
+  AllowAnyAuthenticatedUser?: boolean;
 };
 
 /**
@@ -7245,6 +7248,7 @@ export type AccountWebhookEntityLatestSubscriptionPlanContentGroupsItem = {
    * @nullable
    */
   AccessDeniedPath?: string | null;
+  AllowAnyAuthenticatedUser?: boolean;
 };
 
 /**
@@ -9886,6 +9890,7 @@ export type PlanWebhookEntityContentGroupsItem = {
    * @nullable
    */
   AccessDeniedPath?: string | null;
+  AllowAnyAuthenticatedUser?: boolean;
 };
 
 export interface PlanWebhookEntity {
@@ -10002,6 +10007,7 @@ export type AddOnWebhookEntityContentGroupsItem = {
    * @nullable
    */
   AccessDeniedPath?: string | null;
+  AllowAnyAuthenticatedUser?: boolean;
 };
 
 export interface AddOnWebhookEntity {

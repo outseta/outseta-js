@@ -20,4 +20,5 @@ export type AddOnWebhookEntityContentGroupsItem = {
    * @nullable
    */
   AccessDeniedPath?: string | null;
+  AllowAnyAuthenticatedUser?: boolean;
 };
