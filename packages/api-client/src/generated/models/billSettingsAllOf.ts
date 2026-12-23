@@ -11,6 +11,7 @@ export type BillSettingsAllOf = {
   PaymentsMode?: PaymentsMode;
   BillingSystem?: BillingSystem;
   RestrictSubscriptionActions?: boolean;
+  StripeCheckoutCollectTaxId?: boolean;
   StripeCheckoutRequireBillingAddress?: boolean;
   StripeCheckoutRequireConsentTermsOfService?: boolean;
   /** @nullable */
