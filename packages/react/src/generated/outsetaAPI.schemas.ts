@@ -3628,7 +3628,7 @@ export type QcountConfigAllOf = {
 export type QcountConfig = AbstractQcountBean & QcountConfigAllOf;
 
 /**
- * `100` - Slack, `102` - MagicLinkApiKey, `103` - MagicLinkApiKeySecret, `104` - OAuth_HideCreateAccountLink, `105` - Chat_IsOffline, `106` - HostedPageCustomCode, `107` - RegistrationConfirmationEmailDelaySeconds, `108` - AccountCancellationReasons, `110` - WebhookSignatureKey, `111` - HostedProfileBackLink, `112` - AccountCancellationReasonRequired, `114` - Email_OutsetaBrandingDisabled, `121` - PasswordPolicy, `123` - CRM_FieldSortingEnabled, `124` - CRM_RegistrationCallbackLocations, `125` - KnowledgeBaseVersion, `126` - Support_SpamThreshold, `127` - Email_RestrictedPhrases, `128` - KnowledgeBaseLanguage, `130` - Billing_System, `131` - Billing_RestrictSubscriptionActions, `140` - TwoFactorAuthenticationEnabled, `142` - ForceTwoFactorAuthentication, `143` - MagicLinkLoginEnabled, `148` - Support_DeleteClosedTicketsAfterMonths, `149` - SingleSessionLogin, `152` - CRM_PasswordChangedEmailDisabled, `153` - Setup_SignupTested, `170` - GoogleAnalyticsMeasurementId, `171` - GoogleAnalyticsApiSecret, `190` - Stripe_TaxEnabled, `192` - Stripe_TaxIdTypes, `193` - Stripe_ApplePayMerchantIdDomainAssociation, `194` - Stripe_WebhookSecret, `195` - Stripe_OnlySyncOutsetaCustomers, `196` - Stripe_Checkout_RequireBillingAddress, `197` - Stripe_Checkout_RequireConsentTermsOfService, `198` - Stripe_Checkout_CollectTaxId, `200` - Webflow_AccessToken, `201` - Webflow_SyncEnabled, `202` - Webflow_SyncConfiguration, `203` - Webflow_ApiVersion, `550` - CopyQcount_AddOnMap, `551` - CopyQcount_AccountMap, `552` - CopyQcount_DiscountCouponMap, `553` - CopyQcount_InvoiceMap, `554` - CopyQcount_PersonMap, `555` - CopyQcount_PlanMap, `556` - CopyQcount_PlanFamilyMap, `557` - CopyQcount_SubscriptionMap, `558` - CopyQcount_TransactionMap, `570` - StripeMigration_LastAccountId, `571` - StripeMigration_LastInvoiceId, `572` - StripeMigration_LastExpiredSubscriptionId, `573` - StripeMigration_LastPostExportSubscriptionId, `574` - StripeMigration_LastUsageId, `575` - StripeMigration_SubscriptionExportDate, `576` - StripeMigration_SubscriptionExportIds, `577` - StripeMigration_SubscriptionAddOnExportIds, `578` - StripeMigration_SubscriptionCutoverDate, `579` - StripeMigration_LastPreCutoverExportSubscriptionId
+ * `100` - Slack, `102` - MagicLinkApiKey, `103` - MagicLinkApiKeySecret, `104` - OAuth_HideCreateAccountLink, `105` - Chat_IsOffline, `106` - HostedPageCustomCode, `107` - RegistrationConfirmationEmailDelaySeconds, `108` - AccountCancellationReasons, `109` - DiscordEnabled, `110` - WebhookSignatureKey, `111` - HostedProfileBackLink, `112` - AccountCancellationReasonRequired, `114` - Email_OutsetaBrandingDisabled, `121` - PasswordPolicy, `122` - MembershipLoginAsEnabled, `123` - CRM_FieldSortingEnabled, `124` - CRM_RegistrationCallbackLocations, `125` - KnowledgeBaseVersion, `126` - Support_SpamThreshold, `127` - Email_RestrictedPhrases, `128` - KnowledgeBaseLanguage, `130` - Billing_System, `131` - Billing_RestrictSubscriptionActions, `132` - Email_SendGridHttpsSubuserEnabled, `134` - KnowledgeBase_HttpsEnabled, `140` - TwoFactorAuthenticationEnabled, `141` - TwoFactorAuthenticationAvailable, `142` - ForceTwoFactorAuthentication, `143` - MagicLinkLoginEnabled, `145` - MagicLinkLoginAvailable, `147` - MagicLinkLoginOnlyAvailable, `148` - Support_DeleteClosedTicketsAfterMonths, `149` - SingleSessionLogin, `152` - CRM_PasswordChangedEmailDisabled, `153` - Setup_SignupTested, `170` - GoogleAnalyticsMeasurementId, `171` - GoogleAnalyticsApiSecret, `190` - Stripe_TaxEnabled, `191` - Stripe_TaxBehavior, `192` - Stripe_TaxIdTypes, `193` - Stripe_ApplePayMerchantIdDomainAssociation, `194` - Stripe_WebhookSecret, `195` - Stripe_OnlySyncOutsetaCustomers, `196` - Stripe_Checkout_RequireBillingAddress, `197` - Stripe_Checkout_RequireConsentTermsOfService, `198` - Stripe_Checkout_CollectTaxId, `200` - Webflow_AccessToken, `201` - Webflow_SyncEnabled, `202` - Webflow_SyncConfiguration, `203` - Webflow_ApiVersion, `302` - SqsEmailLogQueueEnabled, `303` - SqsActivityQueueEnabled, `550` - CopyQcount_AddOnMap, `551` - CopyQcount_AccountMap, `552` - CopyQcount_DiscountCouponMap, `553` - CopyQcount_InvoiceMap, `554` - CopyQcount_PersonMap, `555` - CopyQcount_PlanMap, `556` - CopyQcount_PlanFamilyMap, `557` - CopyQcount_SubscriptionMap, `558` - CopyQcount_TransactionMap, `570` - StripeMigration_LastAccountId, `571` - StripeMigration_LastInvoiceId, `572` - StripeMigration_LastExpiredSubscriptionId, `573` - StripeMigration_LastPostExportSubscriptionId, `574` - StripeMigration_LastUsageId, `575` - StripeMigration_SubscriptionExportDate, `576` - StripeMigration_SubscriptionExportIds, `577` - StripeMigration_SubscriptionAddOnExportIds, `578` - StripeMigration_SubscriptionCutoverDate, `579` - StripeMigration_LastPreCutoverExportSubscriptionId, `701` - Flag_TeamRolesEnabled
  */
 export type QcountConfigSettingType = typeof QcountConfigSettingType[keyof typeof QcountConfigSettingType];
 
@@ -3643,11 +3643,13 @@ export const QcountConfigSettingType = {
   HostedPageCustomCode: 106,
   RegistrationConfirmationEmailDelaySeconds: 107,
   AccountCancellationReasons: 108,
+  DiscordEnabled: 109,
   WebhookSignatureKey: 110,
   HostedProfileBackLink: 111,
   AccountCancellationReasonRequired: 112,
   Email_OutsetaBrandingDisabled: 114,
   PasswordPolicy: 121,
+  MembershipLoginAsEnabled: 122,
   CRM_FieldSortingEnabled: 123,
   CRM_RegistrationCallbackLocations: 124,
   KnowledgeBaseVersion: 125,
@@ -3656,9 +3658,14 @@ export const QcountConfigSettingType = {
   KnowledgeBaseLanguage: 128,
   Billing_System: 130,
   Billing_RestrictSubscriptionActions: 131,
+  Email_SendGridHttpsSubuserEnabled: 132,
+  KnowledgeBase_HttpsEnabled: 134,
   TwoFactorAuthenticationEnabled: 140,
+  TwoFactorAuthenticationAvailable: 141,
   ForceTwoFactorAuthentication: 142,
   MagicLinkLoginEnabled: 143,
+  MagicLinkLoginAvailable: 145,
+  MagicLinkLoginOnlyAvailable: 147,
   Support_DeleteClosedTicketsAfterMonths: 148,
   SingleSessionLogin: 149,
   CRM_PasswordChangedEmailDisabled: 152,
@@ -3666,6 +3673,7 @@ export const QcountConfigSettingType = {
   GoogleAnalyticsMeasurementId: 170,
   GoogleAnalyticsApiSecret: 171,
   Stripe_TaxEnabled: 190,
+  Stripe_TaxBehavior: 191,
   Stripe_TaxIdTypes: 192,
   Stripe_ApplePayMerchantIdDomainAssociation: 193,
   Stripe_WebhookSecret: 194,
@@ -3677,6 +3685,8 @@ export const QcountConfigSettingType = {
   Webflow_SyncEnabled: 201,
   Webflow_SyncConfiguration: 202,
   Webflow_ApiVersion: 203,
+  SqsEmailLogQueueEnabled: 302,
+  SqsActivityQueueEnabled: 303,
   CopyQcount_AddOnMap: 550,
   CopyQcount_AccountMap: 551,
   CopyQcount_DiscountCouponMap: 552,
@@ -3696,6 +3706,7 @@ export const QcountConfigSettingType = {
   StripeMigration_SubscriptionAddOnExportIds: 577,
   StripeMigration_SubscriptionCutoverDate: 578,
   StripeMigration_LastPreCutoverExportSubscriptionId: 579,
+  Flag_TeamRolesEnabled: 701,
 } as const;
 
 export interface TeamTwoFactorSettings {
@@ -4725,7 +4736,7 @@ export interface FlatfileImportData {
 }
 
 /**
- * `1` - UpdateSegmentBackGroundTask, `2` - ImportPeopleTask, `3` - ImportAccountTask, `4` - ImportDealTask, `5` - ImportEmailList, `6` - RescheduleDripCampaignTask, `7` - DeleteSegmentPeopleTask, `8` - StartDripCampaignTask, `9` - WebflowSyncTask, `11` - ImportDiscountCouponTask, `12` - RemoveDiscordUserFromAllServersTask, `13` - SendInvoiceEmailTask, `14` - UpdateDiscordUserRolesTask, `15` - StripeBillingSyncTask, `16` - UpdateStripeDefaultSourceTask, `17` - DeleteScheduledCampaignMessagesTask, `18` - SendSpamCheckEmailTask, `19` - UpdateDiscordMemberRolesTask, `20` - SendInvoicePaidEmailTask, `21` - ResendTrialLimitEmailTask, `22` - UpdateStripeSubscriptionApplicationFeePercentTask, `23` - DeleteSupportCaseContentTask, `24` - RepopulateDailySegmentTask, `25` - ExportSegmentPeopleTask, `26` - ImportStripeCatalogTask
+ * `1` - UpdateSegmentBackGroundTask, `2` - ImportPeopleTask, `3` - ImportAccountTask, `4` - ImportDealTask, `5` - ImportEmailList, `6` - RescheduleDripCampaignTask, `7` - DeleteSegmentPeopleTask, `8` - StartDripCampaignTask, `9` - WebflowSyncTask, `11` - ImportDiscountCouponTask, `12` - RemoveDiscordUserFromAllServersTask, `13` - SendInvoiceEmailTask, `14` - UpdateDiscordUserRolesTask, `15` - StripeBillingSyncTask, `16` - UpdateStripeDefaultSourceTask, `17` - DeleteScheduledCampaignMessagesTask, `18` - SendSpamCheckEmailTask, `19` - UpdateDiscordMemberRolesTask, `20` - SendInvoicePaidEmailTask, `21` - ResendTrialLimitEmailTask, `22` - UpdateStripeSubscriptionApplicationFeePercentTask, `23` - DeleteSupportCaseContentTask, `24` - RepopulateDailySegmentTask, `25` - ExportSegmentPeopleTask, `26` - ImportStripeCatalogTask, `27` - StripeBillingCatchUpTask
  */
 export type BackGroundTaskType = typeof BackGroundTaskType[keyof typeof BackGroundTaskType];
 
@@ -4757,6 +4768,7 @@ export const BackGroundTaskType = {
   RepopulateDailySegmentTask: 24,
   ExportSegmentPeopleTask: 25,
   ImportStripeCatalogTask: 26,
+  StripeBillingCatchUpTask: 27,
 } as const;
 
 export type EngagementMetricAllOf = {
